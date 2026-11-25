@@ -306,6 +306,19 @@
   .logo img{padding:4px}
   .tagline.slogan{font-size:16.5px;font-weight:700;color:#fff;line-height:1.65;letter-spacing:-.01em}
   .legal{text-align:center;font-size:13px;color:#9AA6BD;line-height:1.6;margin-top:6px}
+
+  /* ---------- 설명회 자료 PDF ---------- */
+  .btn-pdf{background:#fff;color:var(--navy,#1E2A47);border:1.5px solid #D6DEEB}
+  .btn-pdf small{font-size:13px;font-weight:600;color:#6B7A96;margin-left:4px}
+  .pdf-hint{font-size:13px;color:#7A869E;text-align:center;line-height:1.5;margin-top:-2px}
+  .pdf-hint b{color:#4A5A78}
+  .pdf-card{display:flex;gap:14px;align-items:center;padding:12px;border-radius:16px;background:var(--p-sky,#DDEEFF);margin-bottom:12px}
+  .pdf-card img{flex:none;width:118px;height:auto;border-radius:8px;box-shadow:0 4px 12px rgba(30,42,71,.15);background:#fff}
+  .pdf-card-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .pdf-card-body b{font-size:15px;color:#1E2A47}
+  .pdf-card-body span{font-size:13px;color:#4A5A78;line-height:1.45;word-break:keep-all}
+  .pdf-card-body .pdf-card-cta{font-weight:700;color:#2F6AB0;margin-top:2px}
+  @media (max-width:360px){ .pdf-card img{width:96px} }
 </style>
 </head>
 <body>
@@ -358,6 +371,11 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7-.2.8-.7 2.8-.8 3.2-.1.5.2.5.4.4.2-.1 2.9-2 4-2.8.6.1 1.1.1 1.7.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>
       <span id="kakaoLabel">카카오톡 상담</span>
     </a>
+    <a class="btn btn-pdf" href="allsu-briefing.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+      <span>2026 설명회 자료 보기 <small>PDF · 60쪽</small></span>
+    </a>
+    <p class="pdf-hint">카카오톡에서 자료가 안 열리면 오른쪽 위 ⋮ → <b>다른 브라우저로 열기</b>를 눌러 주세요.</p>
   </div>
 
   <!-- ================= 수업 안내 ================= -->
@@ -457,6 +475,14 @@
   <!-- ================= 더 알아보기 ================= -->
   <section class="card panel" id="panel-more" role="tabpanel" aria-labelledby="t-more">
     <h2 class="card-title"><i></i>더 알아보기</h2>
+    <a class="pdf-card" href="allsu-briefing.pdf" target="_blank" rel="noopener">
+      <img src="pdf-cover.jpg" alt="2026 공부방 설명회 자료 표지 — AI 시대, 흔들리지 않는 수학 공부의 원칙" loading="lazy">
+      <span class="pdf-card-body">
+        <b>2026 공부방 설명회 자료</b>
+        <span>AI 시대 평가 변화 · 5등급제 · 선행의 원칙 · 서·논술형 대비 · 올 수 커리큘럼</span>
+        <span class="pdf-card-cta">PDF 60쪽 · 열어 보기 ›</span>
+      </span>
+    </a>
     <div class="links">
       <a class="link" href="https://blog.naver.com/kdcm3164" target="_blank" rel="noopener">
         <span class="link-ic ic-blog"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14.5"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20V17H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M8 7h8M8 11h6"/></svg></span>
@@ -468,7 +494,7 @@
       </a>
       <a class="link" href="https://sdhuen01-del.github.io/" target="_blank" rel="noopener">
         <span class="link-ic ic-web"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-        <span>원장 포트폴리오<span class="sub">걸어온 길 · 직접 만든 교육 도구</span></span><span class="arrow">›</span>
+        <span>원장 포트폴리오<span class="sub">걸어온 길 · 10년 수업 이력</span></span><span class="arrow">›</span>
       </a>
     </div>
   </section>
