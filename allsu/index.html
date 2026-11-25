@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>올(All) 수 — 이천 초4~중3 수학 공부방</title>
+<meta name="description" content="올바른 수학을 지도하다. 올바른 공부습관을 지도하다. 수학 강사 10년 원장이 직접 지도하는 이천 초4~중3 수학 공부방 올(All) 수.">
+<meta name="theme-color" content="#1E2A47">
+<meta property="og:type" content="website">
+<meta property="og:title" content="올(All) 수 — 이천 초4~중3 수학 공부방">
+<meta property="og:description" content="올바른 수학을 지도하다. 올바른 공부습관을 지도하다. · 수학 강사 10년 원장 직접 지도">
+<meta property="og:url" content="https://sdhuen01-del.github.io/allsu/">
+<meta property="og:image" content="https://sdhuen01-del.github.io/allsu/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --navy:#1E2A47; --navy-2:#2B3A60; --ink:#1E2A47; --soft:#5B6782; --line:#E3E9F3;
+    --bg:#F5F8FD; --white:#fff;
+    --sky:#DDEEFF; --sky-ink:#2F6AB0;
+    --mint:#D8F5E8; --mint-ink:#23805F;
+    --lemon:#FFF2B8; --lemon-ink:#8A6A00;
+    --peach:#FFE2D4; --peach-ink:#B45A35;
+    --lilac:#ECE5FF; --lilac-ink:#6A4FC0;
+    --green:#1F5F2A; --red:#D8322F;
+    --radius:22px; --shadow:0 12px 30px rgba(30,42,71,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  body{font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:84px 0}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--sky-ink);margin-bottom:10px}
+  h2{font-size:clamp(1.6rem,3.6vw,2.2rem);font-weight:800;letter-spacing:-.02em;line-height:1.3}
+  .lead{font-size:16.5px;color:var(--soft);margin-top:12px;max-width:640px}
+  .card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* ---------- 헤더 ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .head{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px}
+  .brand img{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;object-fit:contain;padding:2px}
+  .brand small{display:block;font-size:12px;font-weight:600;color:var(--soft);margin-top:-2px}
+  .head-cta{display:flex;gap:8px}
+  .chip-btn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:100px;font-size:14px;font-weight:700;white-space:nowrap}
+  .chip-btn.kakao{background:#FEE500;color:#191919}
+  .chip-btn.tel{background:var(--navy);color:#fff}
+  .nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 0 10px}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:none;font-size:14px;font-weight:700;color:var(--soft);padding:7px 14px;border-radius:100px;background:var(--bg)}
+  .nav a:hover{background:var(--sky);color:var(--sky-ink)}
+
+  /* ---------- 히어로 ---------- */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(155deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:72px 0 80px}
+  .hero::before,.hero::after{content:'';position:absolute;border-radius:50%}
+  .hero::before{width:380px;height:380px;right:-120px;top:-140px;background:rgba(255,242,184,.14)}
+  .hero::after{width:260px;height:260px;left:-90px;bottom:-120px;background:rgba(216,245,232,.12)}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .badge{display:inline-block;font-size:13.5px;font-weight:700;background:var(--lemon);color:#5A4600;padding:6px 14px;border-radius:100px}
+  .hero h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.25;letter-spacing:-.03em;font-weight:800;margin-top:18px}
+  .hero h1 em{font-style:normal;color:#FFE38A}
+  .hero p{font-size:17px;color:rgba(255,255,255,.85);margin-top:18px;max-width:520px}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:14px;font-size:15.5px;font-weight:800;transition:transform .2s ease}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:19px;height:19px}
+  .btn.kakao{background:#FEE500;color:#191919}
+  .btn.white{background:#fff;color:var(--navy)}
+  .btn.line{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+  .hero-logo{background:#fff;border-radius:28px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:36px;max-width:560px}
+  .hero-facts div{background:rgba(255,255,255,.09);border-radius:14px;padding:14px 12px;text-align:center}
+  .hero-facts b{display:block;font-size:20px}
+  .hero-facts span{font-size:13px;color:rgba(255,255,255,.75)}
+
+  /* ---------- 원장 소개 ---------- */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+  .about .card{padding:30px 28px}
+  .about h3{font-size:19px;font-weight:800;margin-bottom:12px}
+  .career{list-style:none;display:grid;gap:10px}
+  .career li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+  .career li b{flex:none;min-width:58px;font-size:13px;font-weight:800;text-align:center;padding:3px 8px;border-radius:8px;margin-top:2px}
+  .career li:nth-child(1) b{background:var(--sky);color:var(--sky-ink)}
+  .career li:nth-child(2) b{background:var(--mint);color:var(--mint-ink)}
+  .career li:nth-child(3) b{background:var(--lemon);color:var(--lemon-ink)}
+  .career li:nth-child(4) b{background:var(--peach);color:var(--peach-ink)}
+  .philo{background:linear-gradient(160deg,#fff 0%,#F3F7FF 100%)}
+  .philo .slogan{font-size:21px;font-weight:800;line-height:1.55;color:var(--navy)}
+  .philo .slogan span{color:var(--green)}
+  .philo p{color:var(--soft);font-size:15px;margin-top:14px}
+
+  /* ---------- 지도 방식 ---------- */
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  .feat{border-radius:20px;padding:26px 24px}
+  .feat:nth-child(1){background:var(--sky)} .feat:nth-child(2){background:var(--mint)} .feat:nth-child(3){background:var(--lemon)}
+  .feat:nth-child(4){background:var(--peach)} .feat:nth-child(5){background:var(--lilac)} .feat:nth-child(6){background:#fff;box-shadow:var(--shadow)}
+  .feat i{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff;font-weight:800;font-size:14px;color:var(--navy);margin-bottom:14px}
+  .feat h3{font-size:17px;font-weight:800;margin-bottom:6px}
+  .feat p{font-size:14.5px;color:#4A5A78}
+
+  /* ---------- 수업 진행 ---------- */
+  .flow{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+  .flow .card{padding:28px 26px}
+  .flow h3{font-size:18px;font-weight:800;margin:10px 0 6px}
+  .flow .num{display:inline-block;font-size:13px;font-weight:800;padding:4px 10px;border-radius:8px}
+  .flow .card:nth-child(1) .num{background:var(--mint);color:var(--mint-ink)}
+  .flow .card:nth-child(2) .num{background:var(--peach);color:var(--peach-ink)}
+  .flow .desc{font-size:14.5px;color:var(--soft)}
+  .steps{list-style:none;margin-top:16px;display:grid;gap:10px;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:14.5px}
+  .steps li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bg);font-weight:800;font-size:13px;color:var(--navy)}
+  .steps b{display:block;font-size:15px}
+  .steps span{color:var(--soft)}
+
+  /* ---------- 로드맵 ---------- */
+  .road{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .road .card{padding:24px 20px;position:relative;overflow:hidden}
+  .road .card::before{content:'';position:absolute;left:0;top:0;right:0;height:6px}
+  .road .card:nth-child(1)::before{background:#9CC8FF} .road .card:nth-child(2)::before{background:#8FDDB8}
+  .road .card:nth-child(3)::before{background:#FFD66B} .road .card:nth-child(4)::before{background:#FFAE8C}
+  .road .grade{font-size:14px;font-weight:800;color:var(--sky-ink)}
+  .road h3{font-size:16.5px;font-weight:800;margin:6px 0 8px;line-height:1.4}
+  .road p{font-size:14px;color:var(--soft)}
+  .note{margin-top:18px;font-size:14.5px;color:var(--soft);background:#fff;border-radius:16px;padding:16px 20px;border:1px dashed #C9D5EA}
+
+  /* ---------- 수업 안내 · 교습비 ---------- */
+  .price{margin-top:34px;overflow:hidden}
+  .price table{width:100%;border-collapse:collapse;font-size:15.5px}
+  .price th,.price td{padding:16px 18px;text-align:center;border-bottom:1px solid var(--line)}
+  .price th{background:var(--navy);color:#fff;font-size:14px;font-weight:700}
+  .price td:first-child{font-weight:800;text-align:left}
+  .price td.fee{font-weight:800;color:var(--sky-ink)}
+  .price-note{padding:16px 20px;font-size:14px;color:var(--soft);display:grid;gap:4px}
+  .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+  .info-grid .card{padding:20px 22px}
+  .info-grid b{display:block;font-size:13px;color:var(--sky-ink);margin-bottom:4px}
+  .info-grid span{font-size:15.5px;font-weight:700}
+
+  /* ---------- 설명회 자료 ---------- */
+  .pdf{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;padding:26px;margin-top:34px;background:linear-gradient(160deg,var(--sky) 0%,#F3F8FF 100%)}
+  .pdf img{border-radius:12px;box-shadow:0 10px 26px rgba(30,42,71,.18)}
+  .pdf h3{font-size:20px;font-weight:800}
+  .pdf ul{margin:12px 0 0 18px;color:#4A5A78;font-size:15px;display:grid;gap:4px}
+  .pdf .btn{margin-top:20px;background:var(--navy);color:#fff}
+
+  /* ---------- 오시는 길 ---------- */
+  .visit{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:34px}
+  .visit .card{padding:28px 26px}
+  .visit h3{font-size:18px;font-weight:800;margin-bottom:8px}
+  .visit .addr{font-size:17px;font-weight:700}
+  .visit .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .visit .btns a{display:inline-flex;align-items:center;gap:6px;height:46px;padding:0 18px;border-radius:12px;font-weight:800;font-size:14.5px}
+  .visit .map{background:#03C75A;color:#fff}
+  .visit .kmap{background:#FEE500;color:#191919}
+  .contact-list{list-style:none;display:grid;gap:10px}
+  .contact-list a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-radius:14px;background:var(--bg);font-weight:700;font-size:15px}
+  .contact-list a span{color:var(--soft);font-weight:600;font-size:13.5px}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin-top:30px;display:grid;gap:12px}
+  .faq details{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:0 22px}
+  .faq summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:800;font-size:16px;display:flex;justify-content:space-between;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';color:var(--sky-ink);font-size:20px;line-height:1;transition:transform .2s ease}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq p{padding:0 0 20px;color:var(--soft);font-size:15px}
+
+  /* ---------- 상담 CTA ---------- */
+  .cta{background:linear-gradient(155deg,var(--navy),var(--navy-2));color:#fff;text-align:center;border-radius:28px;padding:54px 24px}
+  .cta h2{color:#fff}
+  .cta p{color:rgba(255,255,255,.8);margin-top:10px}
+  .cta .hero-btns{justify-content:center}
+
+  footer{padding:40px 0 120px;font-size:13.5px;color:#7A869E;text-align:center;line-height:1.8}
+  footer b{color:var(--navy)}
+  footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:10px 0}
+  footer .links a{font-weight:700;color:var(--navy)}
+
+  /* ---------- 모바일 하단 고정 버튼 ---------- */
+  .dock{display:none}
+  @media (max-width:860px){
+    section{padding:64px 0}
+    .hero{padding:48px 0 60px}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-logo{max-width:220px;order:-1;border-radius:22px;padding:12px}
+    .about,.flow,.visit{grid-template-columns:1fr}
+    .feat-grid{grid-template-columns:1fr 1fr}
+    .road{grid-template-columns:1fr 1fr}
+    .info-grid{grid-template-columns:1fr}
+    .pdf{grid-template-columns:1fr;text-align:left}
+    .pdf img{max-width:300px}
+    .head-cta .chip-btn.tel{display:none}
+    .dock{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+    .dock a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0;border-radius:12px;font-size:12.5px;font-weight:800}
+    .dock a svg{width:20px;height:20px}
+    .dock .d-tel{background:var(--navy);color:#fff}
+    .dock .d-kakao{background:#FEE500;color:#191919}
+    .dock .d-map{background:var(--bg);color:var(--navy)}
+  }
+  @media (max-width:520px){
+    .feat-grid,.road{grid-template-columns:1fr}
+    .hero-facts b{font-size:17px}
+    .price table{font-size:14px}
+    .price th,.price td{padding:12px 8px}
+    .brand small{display:none}
+    .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="head">
+      <a href="#top" class="brand"><img src="logo.png" alt="올(All) 수 로고"><span>올(All) 수<small>이천 초4~중3 수학 공부방</small></span></a>
+      <div class="head-cta">
+        <a class="chip-btn tel" href="tel:050371551141">상담 전화</a>
+        <a class="chip-btn kakao" href="https://pf.kakao.com/_CxlxkxeX/chat" target="_blank" rel="noopener">카톡 상담</a>
+      </div>
+    </div>
+    <nav class="nav" aria-label="바로가기">
+      <a href="#about">원장 소개</a><a href="#method">지도 방식</a><a href="#roadmap">학년별 로드맵</a><a href="#class">수업 · 교습비</a><a href="#briefing">설명회 자료</a><a href="#visit">오시는 길</a><a href="#faq">자주 묻는 질문</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ================= 히어로 ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">이천 · 초4~중3 수학 공부방</span>
+        <h1>올바른 수학을 지도하다.<br><em>올바른 공부습관</em>을 지도하다.</h1>
+        <p>수학 강사 10년, 중등 수학을 메인으로 가르쳐 온 원장이 아이 한 명 한 명을 1:1로 직접 지도합니다.</p>
+        <div class="hero-btns">
+          <a class="btn kakao" href="https://pf.kakao.com/_CxlxkxeX/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7-.2.8-.7 2.8-.8 3.2-.1.5.2.5.4.4.2-.1 2.9-2 4-2.8.6.1 1.1.1 1.7.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>카카오톡 상담</a>
+          <a class="btn white" href="tel:050371551141"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0503-7155-1141</a>
+          <a class="btn line" href="#briefing">설명회 자료 보기</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>10년</b><span>수학 강사 경력</span></div>
+          <div><b>1:1</b><span>몰입 심화 지도</span></div>
+          <div><b>주 3시간</b><span>주 2회 · 주 3회</span></div>
+        </div>
+      </div>
+      <img class="hero-logo" src="og-image.png" alt="올(All) 수 로고 — 올바른 수학을 지도하다. 올바른 공부습관을 지도하다.">
+    </div>
+  </section>
+
+  <!-- ================= 원장 소개 ================= -->
+  <section id="about">
+    <div class="wrap">
+      <span class="eyebrow">ABOUT</span>
+      <h2>원장 소개</h2>
+      <p class="lead">대치동에서 중등 수학을 메인으로 가르쳐 온 10년의 현장 경험을, 이제 이천 아이들에게 그대로 전합니다.</p>
+      <div class="about">
+        <div class="card">
+          <h3>김도철 원장</h3>
+          <ul class="career">
+            <li><b>10년</b><span>중등 수학 메인 강사 — 종합반 · 입시 준비반 · 경시반</span></li>
+            <li><b>3년</b><span>고1 수학 내신 기초반</span></li>
+            <li><b>2년</b><span>초등 1~6학년 종합 수학</span></li>
+            <li><b>2년</b><span>5~7세 영재 사고력 수업</span></li>
+          </ul>
+        </div>
+        <div class="card philo">
+          <h3>올(All) 수의 교육 철학</h3>
+          <div class="slogan"><span>올바른 수학</span>을 지도하다.<br><span>올바른 공부습관</span>을 지도하다.</div>
+          <p>정답을 외우는 수학이 아니라, 왜 그런지 설명할 수 있는 수학을 가르칩니다. 스스로 계획하고, 틀린 문제를 끝까지 다시 푸는 습관을 함께 길러 줍니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 지도 방식 ================= -->
+  <section id="method" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">METHOD</span>
+      <h2>10년 경력의 전문 수학 지도</h2>
+      <p class="lead">개념의 원리부터 서술형 · 수리논술 기초까지, 학생의 수준과 목표에 맞춰 수학적 사고의 전 과정을 지도합니다.</p>
+      <div class="feat-grid">
+        <div class="feat"><i>01</i><h3>개념 이해와 원리 중심</h3><p>공식 암기에 그치지 않고 수학적 원리와 개념을 정확히 이해해 응용할 수 있도록 지도합니다.</p></div>
+        <div class="feat"><i>02</i><h3>오답 분석과 취약점 보완</h3><p>틀린 원인을 분석하고, 부족한 개념과 문제 해결 과정을 체계적으로 보완합니다.</p></div>
+        <div class="feat"><i>03</i><h3>다양한 표현으로 개념 이해</h3><p>수직선, 좌표와 도형, 수식과 그래프로 하나의 개념을 여러 관점에서 이해합니다.</p></div>
+        <div class="feat"><i>04</i><h3>학생별 수준 맞춤 지도</h3><p>아이마다 다른 이해도와 학습 속도에 맞춰 진도와 학습 방법을 세밀하게 조정합니다.</p></div>
+        <div class="feat"><i>05</i><h3>서술형 · 수리논술 기초</h3><p>서술형 답안을 직접 쓰고 원장이 1:1로 첨삭합니다. 채점 기준표도 함께 공유합니다.</p></div>
+        <div class="feat"><i>06</i><h3>스스로 공부하는 힘</h3><p>진도를 밀어주는 수업이 아니라, 혼자서도 빈틈을 채우는 법을 가르칩니다.</p></div>
+      </div>
+
+      <div class="flow">
+        <div class="card">
+          <span class="num">수업 진행 01</span>
+          <h3>하나의 개념을 여러 방식으로 이해</h3>
+          <p class="desc">강사가 다양한 방식으로 설명하고, 학생도 자신의 이해와 풀이를 직접 설명하며 함께 확인합니다.</p>
+          <ol class="steps">
+            <li><div><b>수직선과 수의 관계</b><span>수직선 위에서 수의 크기와 위치, 관계를 확인</span></div></li>
+            <li><div><b>좌표와 도형</b><span>개념 사이의 관계를 시각적으로 확인</span></div></li>
+            <li><div><b>수식과 그래프</b><span>함께 살펴보며 개념을 시각화하고 비교</span></div></li>
+            <li><div><b>문제에 적용</b><span>이해한 원리를 새로운 문제에 활용</span></div></li>
+          </ol>
+        </div>
+        <div class="card">
+          <span class="num">수업 진행 02</span>
+          <h3>개념 검증부터 정답 확인까지</h3>
+          <p class="desc">알고 있는 개념을 근거로 풀이를 설계하고 결과까지 점검합니다.</p>
+          <ol class="steps">
+            <li><div><b>개념 검증</b><span>사용할 공식과 개념을 정확히 이해하고 있는지 확인</span></div></li>
+            <li><div><b>풀이 설계</b><span>해결 전략과 순서 구성</span></div></li>
+            <li><div><b>논리적 전개</b><span>수학적 근거를 제시하며 풀이 작성</span></div></li>
+            <li><div><b>결과 검토</b><span>논리와 계산을 점검하고 최종 정답 확인</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 학년별 로드맵 ================= -->
+  <section id="roadmap">
+    <div class="wrap">
+      <span class="eyebrow">ROADMAP</span>
+      <h2>초4 ~ 중3, 학년별 로드맵</h2>
+      <p class="lead">2022 개정 교육과정(고1 공통수학 체제)에 맞춰, 목표 고교에 따라 선행의 깊이를 설계합니다.</p>
+      <div class="road">
+        <div class="card"><span class="grade">초4 ~ 초5</span><h3>연산 자동화 + 사고력 수학</h3><p>교과 선행보다 '개념을 스스로 설명하는 힘'과 연산 속도를 함께 잡습니다.</p></div>
+        <div class="card"><span class="grade">초6</span><h3>중등 수학 입문 + 중1 선행</h3><p>방정식 · 함수의 기초 개념을 미리 다져 중학교 전환기의 충격을 줄입니다.</p></div>
+        <div class="card"><span class="grade">중1 ~ 중2</span><h3>중등 전 범위 심화 + 고교 선행 시작</h3><p>내신 대비와 함께 목표 고교 유형에 맞춘 고1 과정 선행을 시작합니다.</p></div>
+        <div class="card"><span class="grade">중3</span><h3>고1 전 범위 선행 + 수학 엔진 완성</h3><p>스스로 공부하는 루틴으로 고1 1학기를 미리 준비합니다.</p></div>
+      </div>
+      <p class="note">특목고 트랙은 깊은 선행, 일반고 트랙은 적정 선행 + 심화로 준비합니다. 진학 희망 고교를 먼저 확인하고, 지금 위치에서부터 무리 없는 범위로 설계합니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= 수업 · 교습비 ================= -->
+  <section id="class" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">CLASS</span>
+      <h2>수업 과정 및 교습비</h2>
+      <p class="lead">주당 학습 시간은 같습니다. 한 번에 길게 집중하면 주 2회, 짧고 자주가 편하면 주 3회를 추천드려요.</p>
+      <div class="card price">
+        <table>
+          <thead><tr><th>구분</th><th>요일</th><th>회당</th><th>주당</th><th>월 교습비</th></tr></thead>
+          <tbody>
+            <tr><td>주 2회반</td><td>화 · 목</td><td>90분</td><td>3시간</td><td class="fee">250,000원</td></tr>
+            <tr><td>주 3회반</td><td>월 · 수 · 금</td><td>60분</td><td>3시간</td><td class="fee">250,000원</td></tr>
+          </tbody>
+        </table>
+        <div class="price-note">
+          <span>· 정규 수업과 서술형 첨삭이 모두 포함됩니다. 교재비 등은 상담 시 안내드립니다.</span>
+          <span>· 수업 시간대는 아이의 일정과 다른 학원 스케줄을 고려해 상담 시 함께 정합니다.</span>
+        </div>
+      </div>
+      <div class="info-grid">
+        <div class="card"><b>대상</b><span>초등 4학년 ~ 중학교 3학년</span></div>
+        <div class="card"><b>수업 방식</b><span>맞춤형 1:1 몰입 심화 지도</span></div>
+        <div class="card"><b>수업 시간</b><span>오후 3시부터</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 설명회 자료 ================= -->
+  <section id="briefing">
+    <div class="wrap">
+      <span class="eyebrow">BRIEFING</span>
+      <h2>2026 공부방 설명회 자료</h2>
+      <div class="card pdf">
+        <img src="../card/pdf-cover.jpg" alt="2026 공부방 설명회 자료 표지 — AI 시대, 흔들리지 않는 수학 공부의 원칙">
+        <div>
+          <h3>AI 시대, 흔들리지 않는 수학 공부의 원칙</h3>
+          <ul>
+            <li>AI 시대 교육 변화와 서 · 논술형 평가 확대</li>
+            <li>5등급제와 고교 선택</li>
+            <li>선행학습의 원칙과 수학 엔진</li>
+            <li>서 · 논술형 평가 대비 전략</li>
+            <li>올 수 커리큘럼 로드맵</li>
+          </ul>
+          <a class="btn" href="../card/allsu-briefing.pdf" target="_blank" rel="noopener">PDF 열어 보기 (60쪽)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 오시는 길 · 연락처 ================= -->
+  <section id="visit" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">LOCATION</span>
+      <h2>오시는 길 · 상담 문의</h2>
+      <div class="visit">
+        <div class="card" style="background:var(--bg)">
+          <h3>주소</h3>
+          <p class="addr">경기 이천시 신중리로6번길 51, 2층 202호</p>
+          <p style="color:var(--soft);font-size:14.5px;margin-top:6px">상담은 전화나 카카오톡으로 미리 약속해 주세요.</p>
+          <div class="btns">
+            <a class="map" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%20%EC%9D%B4%EC%B2%9C%EC%8B%9C%20%EC%8B%A0%EC%A4%91%EB%A6%AC%EB%A1%9C6%EB%B2%88%EA%B8%B8%2051" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="kmap" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%20%EC%9D%B4%EC%B2%9C%EC%8B%9C%20%EC%8B%A0%EC%A4%91%EB%A6%AC%EB%A1%9C6%EB%B2%88%EA%B8%B8%2051" target="_blank" rel="noopener">카카오맵</a>
+          </div>
+        </div>
+        <div class="card" style="background:var(--bg)">
+          <h3>연락처</h3>
+          <ul class="contact-list">
+            <li><a href="tel:050371551141">0503-7155-1141 <span>전화 상담</span></a></li>
+            <li><a href="https://pf.kakao.com/_CxlxkxeX/chat" target="_blank" rel="noopener">카카오톡 채널 '올 수' <span>1:1 상담</span></a></li>
+            <li><a href="mailto:sdhuen04@naver.com">sdhuen04@naver.com <span>이메일</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details><summary>선행을 많이 안 했는데 지금 시작해도 될까요?</summary><p>네, 가능합니다. 진학 희망 고교를 먼저 확인하고, 현재 위치에서부터 역산해 무리 없는 범위로 설계합니다.</p></details>
+        <details><summary>수업은 그룹인가요, 1:1인가요?</summary><p>맞춤형 1:1 몰입 심화 지도가 기본입니다. 아이의 진도와 약점에 맞춰 개별 커리큘럼으로 진행됩니다.</p></details>
+        <details><summary>서술형 · 논술형 대비도 따로 해주나요?</summary><p>네. 서술형 첨삭과 채점 기준표 공유를 정규 커리큘럼에 포함하고 있습니다.</p></details>
+        <details><summary>주 2회와 주 3회, 어떤 걸 선택해야 하나요?</summary><p>주당 학습 시간은 동일합니다. 한 번에 길게 집중하는 편이면 주 2회(90분), 짧고 자주가 편하면 주 3회(60분)를 추천드립니다.</p></details>
+        <details><summary>다른 학원과 병행해도 되나요?</summary><p>네, 가능합니다. 상담 시 전체 스케줄을 함께 확인해 무리 없는 시간대로 배정해드립니다.</p></details>
+        <details><summary>교습비 외 추가 비용이 있나요?</summary><p>월 250,000원에 정규 수업과 서술형 첨삭이 모두 포함됩니다. 교재비 등은 상담 시 안내드립니다.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 상담 CTA ================= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>우리 아이 수학, 어디서 막혔는지<br>함께 찾아보세요</h2>
+        <p>전화나 카카오톡으로 편하게 상담 예약해 주세요.</p>
+        <div class="hero-btns">
+          <a class="btn kakao" href="https://pf.kakao.com/_CxlxkxeX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
+          <a class="btn white" href="tel:050371551141">0503-7155-1141</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>올(All) 수</b> · 원장 김도철 · 경기 이천시 신중리로6번길 51, 2층 202호<br>
+    교습과목: 수학 · 교습비: 월 250,000원 (주 2회 90분 · 주 3회 60분 동일, 주 3시간) · 개인과외교습자 신고번호 제959호
+    <div class="links">
+      <a href="../card/">디지털 명함</a>
+      <a href="https://blog.naver.com/kdcm3164" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://www.instagram.com/kdcm3164/" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://pf.kakao.com/_CxlxkxeX" target="_blank" rel="noopener">카카오톡 채널</a>
+      <a href="../">원장 포트폴리오</a>
+    </div>
+    © 올(All) 수
+  </div>
+</footer>
+
+<!-- 모바일 하단 고정 버튼 -->
+<nav class="dock" aria-label="빠른 연락">
+  <a class="d-tel" href="tel:050371551141"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>전화 상담</a>
+  <a class="d-kakao" href="https://pf.kakao.com/_CxlxkxeX/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7-.2.8-.7 2.8-.8 3.2-.1.5.2.5.4.4.2-.1 2.9-2 4-2.8.6.1 1.1.1 1.7.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>카톡 상담</a>
+  <a class="d-map" href="#visit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>오시는 길</a>
+</nav>
+
+</body>
+</html>
